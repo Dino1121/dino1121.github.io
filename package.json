@@ -1,0 +1,1 @@
+{"name":"hyunseo-lee-portfolio","private":true,"type":"module","scripts":{"build":"node src/build.mjs","dev":"node src/dev.mjs","test":"node --test src/*.test.mjs"},"engines":{"node":">=22"}}
